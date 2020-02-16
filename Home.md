@@ -1,2 +1,2 @@
-## Additional documents
-* [Release Notes]
+## Changes
+* [[Release Notes]]
