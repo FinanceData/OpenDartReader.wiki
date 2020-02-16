@@ -1,0 +1,2 @@
+## Additional documents
+* [Release Notes]
