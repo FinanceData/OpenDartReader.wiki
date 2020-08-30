@@ -44,3 +44,9 @@ dart.retrieve(xls_url, '삼성전자_2018.xls')
 
 https://github.com/FinanceData/OpenDartReader/issues/11
 
+## 4) json_normalize()의 FutureWarning 대응
+다음 에러메시지에 대응 import 예외 처리
+
+```python
+pandas.io.json.json_normalize deprecated use pandas.json_normalize()
+```
