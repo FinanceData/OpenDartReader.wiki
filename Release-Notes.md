@@ -1,3 +1,5 @@
+* 2020-08-30 [[Release Note 0.0.8]]
+* 2020-04-14 [[Release Note 0.0.7]]
 * 2020-03-19 [[Release Note 0.0.6]]
 * 2020-02-16 [[Release Note 0.0.5]]
 * 2020-02-10 [[Release Note 0.0.4]]
