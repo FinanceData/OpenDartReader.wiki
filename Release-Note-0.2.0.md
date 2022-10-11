@@ -24,8 +24,6 @@ dart.attach_doc_list(rcp_no, match='감사의의견서') # 제목이 잘 매치�
 ```
 
 
-## 기타 문서와 가벼운 BUG FIX
-
 ## 사업보고서
 조회 가능 항목 추가 4개에서 28로 확대 (OpenDART API 확장분 반영)
 
@@ -89,5 +87,7 @@ http://dart.fss.or.kr/pdf/download/excel.do?rcp_no=20220308000798&dcm_no=8446647
 [삼성전자]사업보고서_IFRS(원문XBRL)(2022.03.08).zip
 http://dart.fss.or.kr/pdf/download/ifrs.do?rcp_no=20220308000798&dcm_no=8446647&lang=ko
 ```
+
+## 기타 문서(Users Guide)와 가벼운 BUG FIX
 
 
