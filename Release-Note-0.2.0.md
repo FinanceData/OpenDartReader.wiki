@@ -1,8 +1,26 @@
 
 ## 목록 조회 개선
 ```python
-dart.list('삼성전자') # 기업이름 혹은,
-dart.list('005930') # 종목코드를 사용할 수 있습니다
+# 특정기업(삼성전자)의 상장해서 현재까지 모든 공시목록
+dart.list('005930') # 종목코드 혹은, 
+dart.list('삼성전자') # 기업이름을 사용할 수 있습니다
+
+# 2022-07-01 하루동안 모든 기업의 공시목록
+dart.list(start='20200701', end='20200701')
+
+# 삼성전자 2021Q1 재무제표
+dart.finstate('삼성전자', 2021, reprt_code='11013')
+
+# 여러 상장법인(금융업 제외)의 주요계정과목(재무상태표, 손익계산서)
+dart.finstate('005930, 000660, 005380', 2021)
+dart.finstate('삼성전자, SK하이닉스, 현대자동차', 2021)
+
+# 하위 문서(sub_docs), 첨부 문서(attach_doc_list)
+rcp_no = '20220308000798' 
+dart.sub_docs(rcp_no) # 하위 문서 제목과 URL
+dart.sub_docs(rcp_no, match='감사의견')  # 제목이 잘 매치되는 순서로 소트
+dart.attach_doc_list(rcp_no) # 첨부 문서(i.e. 감사보고서) 제목과 URL
+dart.attach_doc_list(rcp_no, match='감사의의견서') # 제목이 잘 매치되는 순서로 소트
 ```
 
 
@@ -71,6 +89,5 @@ http://dart.fss.or.kr/pdf/download/excel.do?rcp_no=20220308000798&dcm_no=8446647
 [삼성전자]사업보고서_IFRS(원문XBRL)(2022.03.08).zip
 http://dart.fss.or.kr/pdf/download/ifrs.do?rcp_no=20220308000798&dcm_no=8446647&lang=ko
 ```
-
 
 
