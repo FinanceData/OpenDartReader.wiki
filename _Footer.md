@@ -1,1 +1,1 @@
-***2020-2022 [FinanceData.KR]() | [facebook.com/financedata]()***
+**2020-2026 [FinanceData.KR]()**
